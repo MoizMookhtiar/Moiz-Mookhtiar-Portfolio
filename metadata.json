@@ -1,0 +1,8 @@
+{
+  "name": "Moiz Mookhtiar Portfolio",
+  "description": "A high-end, minimalist personal portfolio for Moiz Mookhtiar, built with React and Tailwind CSS, featuring AI-generated project imagery.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
